@@ -8,7 +8,7 @@ LATAM and global remote teams.
 
 - 🛰️ Passionate about space exploration and Earth observation systems  
 - 🤖 Deployed internal RAG support bots and self-host LLM inference (Ollama)  
-- ☁️ Certified: GCP ACE · AWS Foundational · Cisco IoT Fundamentals  
+- ☁️ Certified: GCP ACE · Cisco IoT Fundamentals  
 - 📡 Currently studying: AWS Solutions Architect Associate  
 - 🔭 Goal: contribute to satellite operations and space systems infrastructure  
 
@@ -19,15 +19,14 @@ LATAM and global remote teams.
 **Cloud:** GCP · AWS  
 **Infra:** Proxmox · Linux · Docker · Netbird VPN  
 **Monitoring:** Grafana · Prometheus · Zabbix  
-**AI/ML:** Ollama · Google AI Studio  
+**AI/ML:** Ollama · Claude · ChatGPT · Gemini · Google AI Studio  
 **Scripting:** Python · Bash  
 
 ---
 
 ## 🏅 Certifications
 
-- Google Cloud Associate Cloud Engineer  
-- AWS Cloud Practitioner  
+- Google Cloud Associate Cloud Engineer    
 - Cisco IoT Fundamentals  
 - Google AI Studio (Develop AI-Powered Prototypes) 
 - AWS Solutions Architect Associate *(in progress)*  
